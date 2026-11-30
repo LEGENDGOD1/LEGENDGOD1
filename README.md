@@ -37,5 +37,5 @@
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=legendgod1&show_icons=true&locale=en&layout=compact" alt="legendgod1" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=legendgod1&show_icons=true&locale=en&layout=compact&v=5" alt="legendgod1" />
 </p>
