@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=legendgod1&label=Profile%20views&color=0e75b6&style=flat" alt="legendgod1" /> </p>
 
-- 🌱 I’m currently learning **Game Development in C++, AI/ML**
+- 🌱 Learning/Working with Unreal Engine 5 (C++ & Blueprints), combat state & stamina/i-frame systems, and interactive narrative / game design**
 
 - 📝 I do Story Writing for Games. Checkout my Blog on [https://cosmeta.tech](https://cosmeta.tech)
 
