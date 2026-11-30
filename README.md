@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=legendgod1&label=Profile%20views&color=0e75b6&style=flat" alt="legendgod1" />
 </p>
 
-- 🎮 **Gameplay & Combat Systems (UE5):** Building scoped C++ components and Blueprint gameplay logic (`dashstaminastunhit` state gating, stamina caps, timed i-frames, and combat prototypes)
+- 🎮 **Gameplay & Combat Systems (UE5):** Building scoped C++ components and Blueprint gameplay logic ([DashStaminaHitStun](https://github.com/LEGENDGOD1/DashStaminaHitStun))
 - ✍️ **Game & Narrative Design:** Mechanics breakdowns, systems notes, and game writing on **[cosmeta.tech](https://cosmeta.tech)**
 - 🛠️ **Languages & Tools:** C++, Unreal Engine 5 (C++ & Blueprints), Git, C, Python, JavaScript
 - 📫 **Contact:** `2403031461247@paruluniversity.ac.in`
