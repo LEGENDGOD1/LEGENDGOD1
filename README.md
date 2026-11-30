@@ -18,7 +18,7 @@
 
 * **Small, Scoped Prototypes:** Focused mini-projects built around a single mechanic or interaction—cutting scope early when a feature adds complexity without helping the core loop.
 * **Trial-and-Error & Edge Cases:** Learning hands-on by breaking things, stress-testing weird inputs, timers, and state overlaps, and keeping repositories clean so the actual code is easy to read.
-* **Gameplay & Story:** Exploring game mechanics, systems thinking, and narrative concepts alongside code on **[cosmeta.tech](https://cosmeta.tech)**.
+* **Gameplay & Story:** Exploring game mechanics, systems thinking, and narrative concepts and Story Telling/Writing alongside code on **[cosmeta.tech](https://cosmeta.tech)**.
 
 ---
 
