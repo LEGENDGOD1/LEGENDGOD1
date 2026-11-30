@@ -1,6 +1,6 @@
 <!-- Animated Typing Header Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=0x_Dev+%7C+Ayush+Rajpurohit;Unreal+Engine+5+(C%2B%2B+%2F+Blueprints)+%26+Game+Narrative" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=920&height=105&lines=0x_Dev+%7C+Ayush+Rajpurohit;Unreal+Engine+5+(C%2B%2B+%2F+Blueprints)+%26+Game+Narrative" alt="0x_Dev | Ayush Rajpurohit" />
 </p>
 
 <p align="center">
