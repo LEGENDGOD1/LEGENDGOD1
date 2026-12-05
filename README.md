@@ -27,6 +27,7 @@
 | Project | Focus | What It Explores |
 | :--- | :--- | :--- |
 | **[DashStaminaHitStun](https://github.com/LEGENDGOD1/DashStaminaHitStun)** | **Unreal Engine 5 · C++ / Blueprints** | Dashing out of hit range, timed invulnerability windows, hitstun transitions, and stamina constraints. |
+| [PracticeDummyHealth](https://github.com/LEGENDGOD1/PracticeDummyHealth) | Unreal Engine 5 · Pure C++ | Component-based health and clamped damage pipeline (`AActor::TakeDamage`), `FTimerHandle` regeneration lifecycle, and `UDataAsset` stat configuration without Blueprint EventGraph logic. |
 
 ---
 
