@@ -16,9 +16,9 @@
 
 ### How I Approach Work
 
-* **Small, Scoped Prototypes:** Focused mini-projects built around a single mechanic or interaction—cutting scope early when a feature adds complexity without helping the core loop.
-* **Trial-and-Error & Edge Cases:** Learning hands-on by breaking things, stress-testing weird inputs, timers, and state overlaps, and keeping repositories clean so the actual code is easy to read.
-* **Gameplay & Story:** Exploring game mechanics, systems thinking, and narrative concepts and Story Telling/Writing alongside code on **[cosmeta.tech](https://cosmeta.tech)**.
+- **Small, Scoped Prototypes:** Focused mini-projects built around a single mechanic or interaction—cutting scope early when a feature adds complexity without helping the core loop.
+- **Trial-and-Error & Edge Cases:** Learning hands-on by breaking things, stress-testing weird inputs, timers, and state overlaps, and keeping repositories clean so the actual code is easy to read.
+- **Gameplay & Story:** Exploring game mechanics, systems thinking, and narrative concepts and Story Telling/Writing alongside code on **[cosmeta.tech](https://cosmeta.tech)**.
 
 ---
 
@@ -27,7 +27,7 @@
 | Project | Focus | What It Explores |
 | :--- | :--- | :--- |
 | **[DashStaminaHitStun](https://github.com/LEGENDGOD1/DashStaminaHitStun)** | **Unreal Engine 5 · C++ / Blueprints** | Dashing out of hit range, timed invulnerability windows, hitstun transitions, and stamina constraints. |
-| [PracticeDummyHealth](https://github.com/LEGENDGOD1/PracticeDummyHealth) | Unreal Engine 5 · Pure C++ | Component-based health and clamped damage pipeline (`AActor::TakeDamage`), `FTimerHandle` regeneration lifecycle, and `UDataAsset` stat configuration without Blueprint EventGraph logic. |
+| **[PracticeDummyHealth](https://github.com/LEGENDGOD1/PracticeDummyHealth)** | **Unreal Engine 5 · Pure C++** | Component-based health and clamped damage pipeline (`AActor::TakeDamage`), `FTimerHandle` regeneration lifecycle, and `UDataAsset` stat configuration without Blueprint EventGraph logic. |
 
 ---
 
@@ -44,7 +44,7 @@
 <table>
   <tr>
     <td width="52%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=legendgod1&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true&v=11" alt="Top Languages" />
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=legendgod1&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true&v=14" alt="Top Languages" />
     </td>
     <td width="48%" valign="middle">
       <ul>
@@ -57,5 +57,5 @@
 </table>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=legendgod1&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" />
+  <img src="https://ssr-contributions-svg.vercel.app/_/legendgod1?chart=calendar&format=svg&weeks=52&theme=github_dark&widget_size=medium" alt="Contribution Graph" />
 </p>
